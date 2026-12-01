@@ -35,3 +35,4 @@ use the editor.
 
 - Home owns welcome and visit details; keep `/about` as a redirect and preserve the previous home content at `/meat-cuts` so existing links remain usable.
 - Store uploaded app media through asset pointers, and use the same served image in static HTML mirrors to avoid duplicated binaries.
+- Resolve the storefront pointer against its verified Lovable asset-serving origin in both versions; the custom domain returns 404 for the relative asset path.
