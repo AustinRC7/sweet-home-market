@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PrizeSpinner } from "@/components/PrizeSpinner";
 import { ASSET_ORIGIN, RAFFLE } from "@/lib/store";
-import cooler from "@/assets/prize-cooler.png.asset.json";
+import cooler from "@/assets/prize-cooler-red.png.asset.json";
 import fryer from "@/assets/prize-air-fryer.png.asset.json";
 import tv from "@/assets/prize-tv.png.asset.json";
 
