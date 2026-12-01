@@ -21,7 +21,7 @@ export const AISLES = [
 export const SALE = {
   count: 5,
   price: "$19.99",
-  departments: ["Meat", "Produce", "Dairy", "Frozen"],
+  departments: ["Meat", "Dairy", "Grocery", "Produce"],
 } as const;
 
 /** What shoppers can buy in bulk. */

@@ -9,3 +9,5 @@
 - [x] Phone number changed to (334) 676-1433
 - [x] Mexican Spices page (+ html-site/spices.html), no prices
 - [ ] Connect GitHub and set repo to Public (user does this in Project settings → Git)
+
+- [x] Create storefront Home with welcome text and visit details; move previous Home to Meat Cuts; mirror HTML pages

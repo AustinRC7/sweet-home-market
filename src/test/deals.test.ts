@@ -7,8 +7,8 @@ describe("store deals", () => {
     expect(SALE.price).toBe("$19.99");
   });
 
-  it("sale covers meat, produce, dairy and frozen", () => {
-    expect([...SALE.departments]).toEqual(["Meat", "Produce", "Dairy", "Frozen"]);
+  it("sale covers meat, dairy, grocery and produce", () => {
+    expect([...SALE.departments]).toEqual(["Meat", "Dairy", "Grocery", "Produce"]);
   });
 
   it("bulk Mexican groceries include spices, snacks and drinks", () => {

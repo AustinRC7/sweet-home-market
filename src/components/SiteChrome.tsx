@@ -4,7 +4,7 @@ import { STORE } from "@/lib/store";
 const nav = [
   { to: "/", label: "Home" },
   { to: "/products", label: "Products" },
-  { to: "/about", label: "About & Visit" },
+  { to: "/meat-cuts", label: "Meat Cuts" },
   { to: "/spices", label: "Spices" },
 ] as const;
 

@@ -52,7 +52,7 @@ function Spices() {
 
       <div className="mt-20 rounded-[2rem] bg-primary p-10 text-center text-primary-foreground">
         <h2 className="text-3xl font-extrabold">Ready to cook?</h2>
-        <Link to="/about" className="mt-5 inline-block rounded-full bg-accent px-6 py-3 font-bold text-accent-foreground">Get directions →</Link>
+        <Link to="/" hash="visit" className="mt-5 inline-block rounded-full bg-accent px-6 py-3 font-bold text-accent-foreground">Get directions →</Link>
       </div>
     </div>
   );

@@ -32,3 +32,6 @@ use the editor.
 ## Project rules
 
 - Keep a plain static HTML copy of every page (index.html, products.html, about.html + shared CSS) in `html-site/`, mirroring the TanStack routes' content; the school assignment is graded on linked .html files in the repo.
+
+- Home owns welcome and visit details; keep `/about` as a redirect and preserve the previous home content at `/meat-cuts` so existing links remain usable.
+- Store uploaded app media through asset pointers, and use the same served image in static HTML mirrors to avoid duplicated binaries.
