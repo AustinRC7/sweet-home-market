@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import storefront from "@/assets/meat-city-storefront.jpg.asset.json";
+import storefront from "@/assets/meat-city-storefront-full-front.png.asset.json";
 import { VisitDetails } from "@/components/VisitDetails";
 import { Button } from "@/components/ui/button";
 
@@ -24,10 +24,9 @@ export const Route = createFileRoute("/")({
 function Home() {
   return <>
     <section className="storefront-hero">
-      <img src={storefrontUrl} alt="Meat City Supermarket storefront on Fairview Avenue in Montgomery" fetchPriority="high" />
+      <img src={storefrontUrl} alt="The full front of Meat City Supermarket on Fairview Avenue in Montgomery" fetchPriority="high" />
       <div className="storefront-title mx-auto max-w-6xl px-5">
-        <p className="text-sm font-bold">Family owned · Montgomery, Alabama</p>
-        <h1 className="mt-3 text-4xl font-extrabold text-accent md:text-6xl">Welcome to<br />Meat City Supermarket!</h1>
+        <h1 className="text-sm font-bold">Family owned · Montgomery, Alabama</h1>
       </div>
     </section>
     <section className="mx-auto max-w-6xl px-5 pt-12">
