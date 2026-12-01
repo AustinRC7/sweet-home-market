@@ -30,6 +30,21 @@ export const BULK = {
   mexican: ["Spices", "Snacks", "Drinks", "& more"],
 } as const;
 
+/** Everything else shoppers can find in the store, beyond the main aisles. */
+export const CARRY = {
+  intro: "From weeknight dinners to weekend cookouts, Meat City has what your family needs, all under one roof.",
+  items: [
+    { emoji: "🥩", title: "Specialty Meats", text: "goat meat, rabbit, frog legs and oxtail" },
+    { emoji: "🦐", title: "Frozen Seafood", text: "crawfish, crab and more, great for boils, gumbo and fish fries" },
+    { emoji: "❄️", title: "Frozen Foods", text: "frozen vegetables and frozen dinners" },
+    { emoji: "🔥", title: "BBQ & Cookout Supplies", text: "charcoal, propane, coolers and BBQ essentials" },
+    { emoji: "🍳", title: "Kitchen Supplies", text: "pots, pans and utensils" },
+    { emoji: "🧽", title: "Cleaning Products", text: "kitchen, bathroom and laundry" },
+    { emoji: "🧴", title: "Health & Personal Care", text: "over-the-counter medicine, feminine care and toiletries" },
+    { emoji: "🍺", title: "Beer & Wine", text: "for celebrations, cookouts and relaxing at home (must be 21+ with valid ID)" },
+  ],
+} as const;
+
 /** Mexican spices page: what's on the spice racks (no prices shown, per the owner). */
 export const SPICES = {
   brands: ["Mi Costeñita", "Órale!"],

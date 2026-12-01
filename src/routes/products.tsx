@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { AISLES } from "@/lib/store";
+import { AISLES, CARRY } from "@/lib/store";
 import { DealsSection } from "@/components/Deals";
 
 export const Route = createFileRoute("/products")({
@@ -33,6 +33,19 @@ function Products() {
           </section>
         ))}
       </div>
+      <section className="mt-24" aria-labelledby="carry-heading">
+        <h2 id="carry-heading" className="text-4xl font-extrabold">What We Carry</h2>
+        <p className="mt-4 max-w-2xl text-lg text-muted-foreground">{CARRY.intro}</p>
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {CARRY.items.map((c) => (
+            <article key={c.title} className="rounded-[1.5rem] border bg-card p-6">
+              <span className="text-3xl" aria-hidden="true">{c.emoji}</span>
+              <h3 className="mt-3 text-xl font-extrabold">{c.title}</h3>
+              <p className="mt-1 text-muted-foreground">{c.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
       <div className="-mx-5">
         <DealsSection />
       </div>
