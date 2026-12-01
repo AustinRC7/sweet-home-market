@@ -1,6 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import porkTurkey from "@/assets/pork-turkey-cuts.jpg.asset.json";
 import { AISLES, STORE } from "@/lib/store";
 import { DealsSection } from "@/components/Deals";
+
+// The custom domain does not serve Lovable's asset path; use its working asset origin.
+const porkTurkeyUrl = new URL(porkTurkey.url, "https://id-preview--def3fbe6-6747-459f-a9f3-d2827a028867.lovable.app").href;
 
 export const Route = createFileRoute("/meat-cuts")({
   head: () => ({
@@ -40,6 +44,17 @@ function MeatCuts() {
       </section>
 
       <DealsSection />
+
+      <section className="mx-auto mt-24 max-w-6xl px-5">
+        <article className="overflow-hidden rounded-[2rem] bg-card shadow-sm">
+          <img src={porkTurkeyUrl} alt="Pork and turkey cuts in the Meat City cooler, trays tagged Pick 5 for $19.99" className="aspect-[4/3] w-full object-cover" loading="lazy" />
+          <div className="p-6 md:p-8">
+            <p className="text-xs font-bold uppercase tracking-widest text-accent">pick 5 picks</p>
+            <h2 className="mt-1 text-3xl font-extrabold md:text-4xl">Pork &amp; turkey cuts</h2>
+            <p className="mt-3 max-w-2xl text-muted-foreground">Pork shoulder, loin, chops and country ribs, plus whole turkey, drumsticks, thighs and wings — every tray tagged for Pick 5, so five are $19.99.</p>
+          </div>
+        </article>
+      </section>
 
       <section className="mx-auto mt-24 max-w-6xl px-5">
         <div className="flex items-end justify-between gap-4">
