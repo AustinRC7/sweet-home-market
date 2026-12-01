@@ -43,7 +43,6 @@ function Promotions() {
           </div>
         ))}
       </div>
-      <p className="mt-10 text-sm text-muted-foreground">Drag to twirl · tap to spin · double-tap to pop</p>
     </div>
   );
 }
