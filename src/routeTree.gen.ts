@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as MeatCutsRouteImport } from './routes/meat-cuts'
 import { Route as ProductsRouteImport } from './routes/products'
+import { Route as PromotionsRouteImport } from './routes/promotions'
 import { Route as SpicesRouteImport } from './routes/spices'
 
 const IndexRoute = IndexRouteImport.update({
@@ -35,6 +36,11 @@ const ProductsRoute = ProductsRouteImport.update({
   path: '/products',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PromotionsRoute = PromotionsRouteImport.update({
+  id: '/promotions',
+  path: '/promotions',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SpicesRoute = SpicesRouteImport.update({
   id: '/spices',
   path: '/spices',
@@ -46,6 +52,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/meat-cuts': typeof MeatCutsRoute
   '/products': typeof ProductsRoute
+  '/promotions': typeof PromotionsRoute
   '/spices': typeof SpicesRoute
 }
 export interface FileRoutesByTo {
@@ -53,6 +60,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/meat-cuts': typeof MeatCutsRoute
   '/products': typeof ProductsRoute
+  '/promotions': typeof PromotionsRoute
   '/spices': typeof SpicesRoute
 }
 export interface FileRoutesById {
@@ -61,14 +69,23 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/meat-cuts': typeof MeatCutsRoute
   '/products': typeof ProductsRoute
+  '/promotions': typeof PromotionsRoute
   '/spices': typeof SpicesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/about' | '/meat-cuts' | '/products' | '/spices'
+  fullPaths:
+    '/' | '/about' | '/meat-cuts' | '/products' | '/promotions' | '/spices'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/about' | '/meat-cuts' | '/products' | '/spices'
-  id: '__root__' | '/' | '/about' | '/meat-cuts' | '/products' | '/spices'
+  to: '/' | '/about' | '/meat-cuts' | '/products' | '/promotions' | '/spices'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/meat-cuts'
+    | '/products'
+    | '/promotions'
+    | '/spices'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -76,6 +93,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   MeatCutsRoute: typeof MeatCutsRoute
   ProductsRoute: typeof ProductsRoute
+  PromotionsRoute: typeof PromotionsRoute
   SpicesRoute: typeof SpicesRoute
 }
 
@@ -109,6 +127,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProductsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/promotions': {
+      id: '/promotions'
+      path: '/promotions'
+      fullPath: '/promotions'
+      preLoaderRoute: typeof PromotionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/spices': {
       id: '/spices'
       path: '/spices'
@@ -124,6 +149,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   MeatCutsRoute: MeatCutsRoute,
   ProductsRoute: ProductsRoute,
+  PromotionsRoute: PromotionsRoute,
   SpicesRoute: SpicesRoute,
 }
 export const routeTree = rootRouteImport

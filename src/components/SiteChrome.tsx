@@ -6,6 +6,7 @@ const nav = [
   { to: "/products", label: "Products" },
   { to: "/meat-cuts", label: "Meat Cuts" },
   { to: "/spices", label: "Spices" },
+  { to: "/promotions", label: "Promotions" },
 ] as const;
 
 export function SiteHeader() {
