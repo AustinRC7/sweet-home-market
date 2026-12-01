@@ -50,11 +50,9 @@
   h1, h2, h3 { @apply font-display tracking-tight; }
 }
 
-.storefront-hero { position: relative; height: 560px; overflow: hidden; }
-.storefront-hero > img { width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+.storefront-hero { position: relative; overflow: hidden; }
+.storefront-hero > img { width: 100%; height: auto; display: block; }
 .storefront-title { position: absolute; inset: 0; padding-top: 32px; color: var(--foreground); }
 @media (max-width: 767px) {
-  .storefront-hero { height: 250px; }
-  .storefront-hero > img { object-fit: cover; object-position: center; }
   .storefront-title { padding-top: 20px; }
 }
