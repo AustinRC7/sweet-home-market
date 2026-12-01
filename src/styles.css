@@ -51,7 +51,7 @@
 }
 
 .storefront-hero { position: relative; overflow: hidden; }
-.storefront-hero > img { width: 100%; height: auto; display: block; }
+.storefront-hero > img { width: 100%; height: auto; aspect-ratio: 1920 / 693; object-fit: cover; object-position: center bottom; display: block; }
 .storefront-title { position: absolute; inset: 0; padding-top: 32px; color: var(--foreground); }
 @media (max-width: 767px) {
   .storefront-title { padding-top: 20px; }
