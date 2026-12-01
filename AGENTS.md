@@ -37,3 +37,4 @@ use the editor.
 - Store uploaded app media through asset pointers, and use the same served image in static HTML mirrors to avoid duplicated binaries.
 - Resolve the storefront pointer against its verified Lovable asset-serving origin in both versions; the custom domain returns 404 for the relative asset path.
 - Raffle prize names stay vague (brand + type only) and prize pictures are generic, so product prices cannot be looked up; prize images stay small so the page scrolls freely.
+- Store retired promotion backups outside the served project in Files; remove their route and static HTML page so direct links cannot expose retired offers.

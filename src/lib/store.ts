@@ -58,11 +58,3 @@ export const SPICES = {
 /** Origin that serves Lovable asset pointers (the custom domain 404s on relative asset paths). */
 export const ASSET_ORIGIN = "https://id-preview--def3fbe6-6747-459f-a9f3-d2827a028867.lovable.app";
 
-/** Raffle promotion. Prize names are kept vague on purpose so prices can't be looked up. */
-export const RAFFLE = {
-  tickets: [
-    { price: "$100", label: "3 Raffle Tickets" },
-    { price: "$50", label: "1 Raffle Ticket" },
-  ],
-  prizes: ["Yeti Cooler", "Ninja Air Fryer", "Vizio 50\" TV"],
-} as const;
