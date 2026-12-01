@@ -28,7 +28,7 @@ function Home() {
     <section className="mx-auto max-w-6xl px-5 pt-12">
       <div className="max-w-3xl space-y-5 text-lg leading-relaxed text-muted-foreground">
         <p>We're a family-owned grocery store, run locally, where everyday American favorites sit next to international foods from around the world. Shop fresh produce, quality meats, dairy and all your grocery essentials. We have something for every family.</p>
-        <p className="font-bold text-primary">Don't miss our popular Pick 5 for $19.99 deal, with great picks from our meat, dairy, grocery and produce departments.</p>
+        <p className="font-bold text-accent">Don't miss our popular Pick 5 for $19.99 deal, with great picks from our meat, dairy, grocery and produce departments.</p>
         <p>We take pride in great variety, everyday value and friendly hometown service. Shop local, save more and see the difference!</p>
       </div>
       <div className="mt-8 flex flex-wrap gap-3">
