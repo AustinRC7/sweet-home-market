@@ -20,7 +20,6 @@ function Products() {
   return (
     <div className="mx-auto max-w-6xl px-5 pt-12">
       <h1 className="text-5xl font-extrabold md:text-6xl">Walk the aisles 🛒</h1>
-      <p className="mt-4 max-w-xl text-lg text-muted-foreground">A peek at what you'll find inside. Selection changes daily, so come see what's fresh.</p>
       <section className="mt-12" aria-labelledby="carry-heading">
         <h2 id="carry-heading" className="text-4xl font-extrabold">What We Carry</h2>
         <p className="mt-4 max-w-2xl text-lg text-muted-foreground">{CARRY.intro}</p>
