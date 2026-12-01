@@ -22,7 +22,7 @@ function Home() {
       <img src={storefront.url} alt="Meat City Supermarket storefront on Fairview Avenue in Montgomery" fetchPriority="high" />
       <div className="storefront-title mx-auto max-w-6xl px-5">
         <p className="text-sm font-bold">Family owned · Montgomery, Alabama</p>
-        <h1 className="mt-3 text-4xl font-extrabold md:text-6xl">Welcome to<br />Meat City Supermarket!</h1>
+        <h1 className="mt-3 text-4xl font-extrabold text-accent md:text-6xl">Welcome to<br />Meat City Supermarket!</h1>
       </div>
     </section>
     <section className="mx-auto max-w-6xl px-5 pt-12">
@@ -32,7 +32,7 @@ function Home() {
         <p>We take pride in great variety, everyday value and friendly hometown service. Shop local, save more and see the difference!</p>
       </div>
       <div className="mt-8 flex flex-wrap gap-3">
-        <Button asChild size="lg"><Link to="/meat-cuts">Meat cuts & deals <ArrowRight /></Link></Button>
+        <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90"><Link to="/meat-cuts">Meat cuts & deals <ArrowRight /></Link></Button>
         <Button asChild size="lg" variant="outline"><Link to="/products">Browse the aisles <ArrowRight /></Link></Button>
       </div>
     </section>
