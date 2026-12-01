@@ -21,7 +21,20 @@ function Products() {
     <div className="mx-auto max-w-6xl px-5 pt-12">
       <h1 className="text-5xl font-extrabold md:text-6xl">Walk the aisles 🛒</h1>
       <p className="mt-4 max-w-xl text-lg text-muted-foreground">A peek at what you'll find inside. Selection changes daily, so come see what's fresh.</p>
-      <div className="mt-12 space-y-16">
+      <section className="mt-12" aria-labelledby="carry-heading">
+        <h2 id="carry-heading" className="text-4xl font-extrabold">What We Carry</h2>
+        <p className="mt-4 max-w-2xl text-lg text-muted-foreground">{CARRY.intro}</p>
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {CARRY.items.map((c) => (
+            <article key={c.title} className="rounded-[1.5rem] border bg-card p-6">
+              <span className="text-3xl" aria-hidden="true">{c.emoji}</span>
+              <h3 className="mt-3 text-xl font-extrabold">{c.title}</h3>
+              <p className="mt-1 text-muted-foreground">{c.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+      <div className="mt-16 space-y-16">
         {AISLES.map((a, i) => (
           <section key={a.title} className="grid items-center gap-8 md:grid-cols-2">
             <img src={a.img} alt={a.title} loading="lazy" className={`aspect-[4/3] w-full rounded-[2rem] object-cover shadow-lg ${i % 2 ? "md:order-2" : ""}`} />
