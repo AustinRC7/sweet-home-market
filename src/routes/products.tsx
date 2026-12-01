@@ -6,7 +6,7 @@ export const Route = createFileRoute("/products")({
   head: () => ({
     meta: [
       { title: "Products & Aisles | Meat City Supermarket" },
-      { name: "description", content: "Browse Meat City's meat counter, fresh produce, dairy and grocery aisles in Montgomery, AL. Pick 5 for $19.99 and bulk meat & Mexican groceries." },
+      { name: "description", content: "Browse Meat City's meat counter, fresh produce, dairy and grocery aisles in Montgomery, AL. Bulk meat and Mexican groceries, too." },
       { property: "og:title", content: "Products & Aisles | Meat City Supermarket" },
       { property: "og:description", content: "Meat counter, produce, dairy and Mexican groceries." },
       { property: "og:type", content: "website" },

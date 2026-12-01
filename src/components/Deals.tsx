@@ -7,7 +7,7 @@ export function DealsSection() {
       <div className="mt-8 grid gap-5 md:grid-cols-5">
         <article className="relative overflow-hidden rounded-[2rem] bg-accent p-8 text-accent-foreground shadow-lg md:col-span-3 md:p-10">
           <span className="inline-block rotate-[-6deg] rounded-xl bg-background px-4 py-1 font-display text-2xl font-extrabold text-accent shadow">SALE!</span>
-          <img src="/images/pick5.jpg" alt="Meat trays with orange Pick 5 for $19.99 labels" loading="lazy" className="mt-5 aspect-[4/3] w-full rounded-2xl object-cover shadow" />
+          <img src="/images/pick5.jpg" alt="Meat trays with orange Pick 5 labels" loading="lazy" className="mt-5 aspect-[4/3] w-full rounded-2xl object-cover shadow" />
           <p className="mt-6 font-display text-6xl font-extrabold leading-none md:text-7xl">
             Pick {SALE.count}<span className="block text-3xl md:text-4xl">for {SALE.price}</span>
           </p>
@@ -19,7 +19,7 @@ export function DealsSection() {
           </ul>
         </article>
         <article className="rounded-[2rem] bg-secondary p-8 text-secondary-foreground md:col-span-2 md:p-10">
-          <p className="text-xs font-bold uppercase tracking-widest text-accent">stock up</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-accent">Stock up</p>
           <h3 className="mt-2 text-3xl font-extrabold">Buy in bulk</h3>
           <div className="mt-5 space-y-4">
             <div>

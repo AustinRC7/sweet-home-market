@@ -10,11 +10,11 @@ export const STORE = {
 };
 
 export const AISLES = [
-  { title: "The Meat Counter", tag: "our specialty", img: "/images/meat.jpg", text: "Fresh-cut beef, pork and chicken, steaks, ribs and family packs at prices that make sense." },
-  { title: "Butcher Favorites", tag: "grill ready", img: "/images/more-meat.jpg", text: "Marinated cuts, sausages, carne asada and party-size packs for cookouts." },
-  { title: "Fresh Produce", tag: "picked daily", img: "/images/produce.jpg", text: "A big produce section with everyday fruits and veggies plus chiles, tomatillos and more." },
-  { title: "Dairy & Cold", tag: "stay chill", img: "/images/dairy.jpg", text: "Milk, eggs, cheese, crema, yogurt and the cold drinks you came in for." },
-  { title: "Grocery Aisles", tag: "the essentials", img: "/images/aisles.jpg", text: "Pantry staples, snacks, spices and Mexican groceries all in one stop." },
+  { title: "The Meat Counter", tag: "Our specialty", img: "/images/meat.jpg", text: "Fresh-cut beef, pork and chicken, steaks, ribs and family packs at prices that make sense." },
+  { title: "Butcher Favorites", tag: "Grill ready", img: "/images/more-meat.jpg", text: "Marinated cuts, sausages, carne asada and party-size packs for cookouts." },
+  { title: "Fresh Produce", tag: "Picked daily", img: "/images/produce.jpg", text: "A big produce section with everyday fruits and veggies, plus chiles, tomatillos and more." },
+  { title: "Dairy & Cold", tag: "Stay chill", img: "/images/dairy.jpg", text: "Milk, eggs, cheese, crema, yogurt and the cold drinks you came in for." },
+  { title: "Grocery Aisles", tag: "The essentials", img: "/images/aisles.jpg", text: "Pantry staples, snacks, spices and Mexican groceries, all in one stop." },
 ];
 
 /** Current in-store deal: mix and match any five items from these departments. */
@@ -34,14 +34,14 @@ export const BULK = {
 export const CARRY = {
   intro: "From weeknight dinners to weekend cookouts, Meat City has what your family needs, all under one roof.",
   items: [
-    { emoji: "🥩", title: "Specialty Meats", text: "goat meat, rabbit, frog legs and oxtail" },
-    { emoji: "🦐", title: "Frozen Seafood", text: "crawfish, crab and more, great for boils, gumbo and fish fries" },
-    { emoji: "❄️", title: "Frozen Foods", text: "frozen vegetables and frozen dinners" },
-    { emoji: "🔥", title: "BBQ & Cookout Supplies", text: "charcoal, propane, coolers and BBQ essentials" },
-    { emoji: "🍳", title: "Kitchen Supplies", text: "pots, pans and utensils" },
-    { emoji: "🧽", title: "Cleaning Products", text: "kitchen, bathroom and laundry" },
-    { emoji: "🧴", title: "Health & Personal Care", text: "over-the-counter medicine, feminine care and toiletries" },
-    { emoji: "🍺", title: "Beer & Wine", text: "for celebrations, cookouts and relaxing at home (must be 21+ with valid ID)" },
+    { emoji: "🥩", title: "Specialty Meats", text: "Goat meat, rabbit, frog legs and oxtail." },
+    { emoji: "🦐", title: "Frozen Seafood", text: "Crawfish, crab and more, great for boils, gumbo and fish fries." },
+    { emoji: "❄️", title: "Frozen Foods", text: "Frozen vegetables and frozen dinners." },
+    { emoji: "🔥", title: "BBQ & Cookout Supplies", text: "Charcoal, propane, coolers and BBQ essentials." },
+    { emoji: "🍳", title: "Kitchen Supplies", text: "Pots, pans and utensils." },
+    { emoji: "🧽", title: "Cleaning Products", text: "Kitchen, bathroom and laundry." },
+    { emoji: "🧴", title: "Health & Personal Care", text: "Over-the-counter medicine, feminine care and toiletries." },
+    { emoji: "🍺", title: "Beer & Wine", text: "For celebrations, cookouts and relaxing at home (must be 21+ with valid ID)." },
   ],
 } as const;
 
@@ -56,15 +56,15 @@ export const SPICES = {
   ],
   groups: [
     {
-      emoji: "🌶️", title: "Dried chiles", tag: "bring the heat",
+      emoji: "🌶️", title: "Dried chiles", tag: "Bring the heat",
       items: [["Guajillo", "mild & fruity"], ["Ancho", "sweet & smoky"], ["New Mexico", "earthy, gentle heat"], ["Chile de árbol", "hot & sharp"], ["Puya", "bright & spicy"], ["Chiltepín", "tiny but fiery"]],
     },
     {
-      emoji: "🫙", title: "Spices & herbs", tag: "whole or ground",
+      emoji: "🫙", title: "Spices & herbs", tag: "Whole or ground",
       items: [["Comino", "warm & earthy"], ["Canela entera", "sweet cinnamon sticks"], ["Anís estrella", "licorice-sweet"], ["Ajo granulado", "toasty garlic"], ["Laurel", "bay leaf, herbal"], ["Epazote", "bold, for beans"], ["Tomillo", "thyme, woodsy"], ["Ajonjolí", "sesame, nutty"], ["Birria & menudo mix", "ready-to-go blends"], ["Adobo & sazón", "all-purpose seasoning"]],
     },
     {
-      emoji: "🍵", title: "Teas & kitchen extras", tag: "abuela approved",
+      emoji: "🍵", title: "Teas & kitchen extras", tag: "Abuela approved",
       items: [["Flor de manzanilla", "calming chamomile"], ["Hierbabuena", "cool mint"], ["Flor de Jamaica", "tart hibiscus"], ["Té de limón", "lemongrass, citrusy"], ["Rosa de Castilla", "soft & floral"], ["Hoja para tamal", "corn husks for tamales"], ["Pepitas", "pumpkin seeds"]],
     },
   ],

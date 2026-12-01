@@ -17,7 +17,7 @@ describe("what we carry", () => {
 
   it("specialty meats are goat, rabbit, frog legs and oxtail", () => {
     const meats = CARRY.items.find((c) => c.title === "Specialty Meats");
-    expect(meats?.text).toBe("goat meat, rabbit, frog legs and oxtail");
+    expect(meats?.text).toBe("Goat meat, rabbit, frog legs and oxtail.");
   });
 
   it("beer and wine is marked 21+ with valid ID", () => {

@@ -5,7 +5,7 @@ export const Route = createFileRoute("/spices")({
   head: () => ({
     meta: [
       { title: "Mexican Spices | Meat City Supermarket" },
-      { name: "description", content: "Dried chiles, canela, comino, oregano, teas and more. Shop Mexican spices from Mi Costeñita and Órale! at Meat City in Montgomery, AL." },
+      { name: "description", content: "Dried chiles, canela, comino, teas and more at Meat City in Montgomery, AL." },
       { property: "og:title", content: "Mexican Spices | Meat City Supermarket" },
       { property: "og:description", content: "Dried chiles, spices, herbs and teas at Meat City in Montgomery." },
       { property: "og:type", content: "website" },
@@ -21,7 +21,7 @@ function Spices() {
       <span className="rounded-full bg-secondary px-4 py-1 text-sm font-medium">✦ Especias · now on the shelves</span>
       <h1 className="mt-5 text-5xl font-extrabold md:text-6xl">Mexican spices 🌶️</h1>
       <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-        Two whole displays of dried chiles, spices, herbs and teas from {SPICES.brands.join(" and ")}. Everything you need for salsa, mole, pozole, tamales and more.
+        Two whole displays of dried chiles, spices, herbs and teas from {SPICES.brands.join(" and ")} Everything you need for salsa, mole, pozole, tamales and more.
       </p>
 
       <div className="mt-10 grid gap-5 sm:grid-cols-2">

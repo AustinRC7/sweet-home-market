@@ -14,7 +14,7 @@ export const Route = createFileRoute("/meat-cuts")({
       { title: "Meat Cuts & Deals | Meat City Supermarket" },
       { name: "description", content: "Fresh-cut meat, a big produce section and Mexican groceries at 15 W Fairview Ave, Montgomery. Pick 5 for $19.99 and bulk buys. Open 8 AM–8 PM daily." },
       { property: "og:title", content: "Meat Cuts & Deals | Meat City Supermarket" },
-      { property: "og:description", content: "Fresh meat, produce and groceries. Pick 5 for $19.99 and bulk buys. Open 8 AM–8 PM daily." },
+      { property: "og:description", content: "Fresh-cut meat, produce and groceries, plus bulk buys. Open 8 AM–8 PM daily." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -27,7 +27,7 @@ function MeatCuts() {
     <>
       <section className="mx-auto grid max-w-6xl items-center gap-10 px-5 pt-12 md:grid-cols-2 md:pt-20">
         <div>
-          <span className="inline-block rounded-full bg-secondary px-4 py-1 text-sm font-medium text-secondary-foreground">📍 Fairview Ave · open till 8</span>
+          <span className="inline-block rounded-full bg-secondary px-4 py-1 text-sm font-medium text-secondary-foreground">📍 Fairview Ave · Open till 8</span>
           <h1 className="mt-5 text-5xl font-extrabold leading-[1.02] md:text-7xl">
             Meat cuts.<br />Real prices.<br /><span className="text-accent">Big flavor.</span>
           </h1>
@@ -49,22 +49,22 @@ function MeatCuts() {
 
       <section className="mx-auto mt-24 max-w-6xl px-5">
         <article className="overflow-hidden rounded-[2rem] bg-card shadow-sm">
-          <img src={porkTurkeyUrl} alt="Pork and turkey cuts in the Meat City cooler, trays tagged Pick 5 for $19.99" className="aspect-[4/3] w-full object-cover" loading="lazy" />
+          <img src={porkTurkeyUrl} alt="Pork shoulder, loin, chops and country ribs with whole turkey, drumsticks, thighs and wings in the Meat City cooler" className="aspect-[4/3] w-full object-cover" loading="lazy" />
           <div className="p-6 md:p-8">
-            <p className="text-xs font-bold uppercase tracking-widest text-accent">pick 5 picks</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-accent">Pick 5 picks</p>
             <h2 className="mt-1 text-3xl font-extrabold md:text-4xl">Pork &amp; turkey cuts</h2>
-            <p className="mt-3 max-w-2xl text-muted-foreground">Pork shoulder, loin, chops and country ribs, plus whole turkey, drumsticks, thighs and wings — every tray tagged for Pick 5, so five are $19.99.</p>
+            <p className="mt-3 max-w-2xl text-muted-foreground">Pork shoulder, loin, chops and country ribs, plus whole turkey, drumsticks, thighs and wings — all tagged in the case.</p>
           </div>
         </article>
       </section>
 
       <section className="mx-auto mt-24 max-w-6xl px-5">
         <article className="overflow-hidden rounded-[2rem] bg-card shadow-sm">
-          <img src={beefSausageUrl} alt="Beef steaks, fajita kits, ground turkey, burger patties and sausages in the Meat City cooler, trays tagged Pick 5 for $19.99" className="aspect-[4/3] w-full object-cover" loading="lazy" />
+          <img src={beefSausageUrl} alt="Beef steaks, fajita kits, ground turkey, burger patties and sausages in the Meat City cooler" className="aspect-[4/3] w-full object-cover" loading="lazy" />
           <div className="p-6 md:p-8">
-            <p className="text-xs font-bold uppercase tracking-widest text-accent">pick 5 picks</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-accent">From the meat case</p>
             <h2 className="mt-1 text-3xl font-extrabold md:text-4xl">Beef, sausage &amp; marinades</h2>
-            <p className="mt-3 max-w-2xl text-muted-foreground">Beef steaks, fajita kits with peppers and onions, ground turkey, burger patties, marinated strips and sausages — every tray tagged for Pick 5, so five are $19.99.</p>
+            <p className="mt-3 max-w-2xl text-muted-foreground">Beef steaks, fajita kits with peppers and onions, ground turkey, burger patties, marinated strips and sausages — everything you need for the grill.</p>
           </div>
         </article>
       </section>

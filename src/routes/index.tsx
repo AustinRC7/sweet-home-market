@@ -12,7 +12,7 @@ export const Route = createFileRoute("/")({
     { title: "Meat City Supermarket | Your Montgomery Neighborhood Grocery" },
     { name: "description", content: "Family-owned and locally run in Montgomery. Shop fresh produce, quality meats, American favorites and international groceries. Visit us daily, 8 AM–8 PM." },
     { property: "og:title", content: "Meat City Supermarket | Your Montgomery Neighborhood Grocery" },
-    { property: "og:description", content: "Shop local, save more. Fresh groceries, international foods and Pick 5 for $19.99 at 15 W Fairview Ave." },
+    { property: "og:description", content: "Shop local, save more. Fresh groceries and international foods at 15 W Fairview Ave in Montgomery." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
     { property: "og:image", content: storefrontUrl },
